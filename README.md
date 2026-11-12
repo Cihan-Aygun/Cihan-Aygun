@@ -1,7 +1,7 @@
 # Hi there, I'm Cihan Aygün! 👋
 
 ### 🚀 Aspiring AI Engineer | Python Developer
-I'm a developer based in **Istanbul**, passionate about **Data Structures**, **Machine Learning**, and building intelligent systems.
+I'm a developer based in **Adana**, passionate about **Data Structures**, **Machine Learning**, and building intelligent systems.
 
 - 🔭 I’m currently working on **Data Structures & Algorithms**
 - 🌱 I’m currently learning **Deep Learning & Neural Networks**
