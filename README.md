@@ -1,28 +1,19 @@
-# Hi there, I'm Cihan Aygün! 👋
+# Cihan Aygün
 
-### 🚀 Aspiring AI Engineer | Python Developer
-I'm a developer based in **Adana**, passionate about **Data Structures**, **Machine Learning**, and building intelligent systems.
+Adana Alparslan Türkeş Bilim ve Teknoloji Üniversitesi'nde Yapay Zeka Mühendisliği öğrencisiyim. Python ve Java ile algoritma, veri işleme ve küçük web uygulamaları üzerinde çalışıyorum.
 
-- 🔭 I’m currently working on **Data Structures & Algorithms**
-- 🌱 I’m currently learning **Deep Learning & Neural Networks**
-- 🤖 I’m looking to collaborate on **Open Source AI Projects**
-- 📫 How to reach me: **cihanaygun288@gmail.com**
+## Bazı çalışmalar
 
----
+| Proje | Konusu |
+|---|---|
+| [AirOps](https://github.com/Cihan-Aygun/airops) | Örnek uçuş programında gecikme yayılımı ve rota değişimi |
+| [PozAsistanı](https://github.com/Cihan-Aygun/poz-asistani) | Tarayıcıda fotoğraf poz rehberi ve eklem açısı karşılaştırma |
+| [ServisPlan](https://github.com/Cihan-Aygun/servisplan) | Araç, yolcu ve sefer planlama denemesi |
+| [İlmek](https://github.com/Cihan-Aygun/ilmek) | Artan kumaşlarla ihtiyaçları eşleştirme |
+| [FrostShift](https://github.com/Cihan-Aygun/frostshift) | Örnek stok ve taşıma politikalarını karşılaştırma |
+| [Java rota planlayıcı](https://github.com/Cihan-Aygun/dijkstra-pathfinding-java) | Graf ve Dijkstra uygulaması |
+| [Python veri yapıları](https://github.com/Cihan-Aygun/data-structures-python) | Bağlı liste, arama ağacı ve graf çalışmaları |
 
-### 🛠️ Languages & Tools I Use
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+Bu projelerin çoğu öğrenme amaçlı yerel prototipler. Her reponun README'sinde çalıştırma adımları ve sınırlamalar var. Testler ve açıklamalar üzerinde çalışmaya devam ediyorum.
 
----
-
-### 📊 My GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Cihan-Aygun&show_icons=true&theme=tokyonight&hide_border=true" alt="Cihan's Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cihan-Aygun&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
-</p>
+[Portföy](https://cihan-aygun.github.io) · [E-posta](mailto:cihanaygun288@gmail.com)
